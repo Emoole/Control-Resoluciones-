@@ -1,0 +1,230 @@
+2026-01-15 14:08:59 | INFO | Inicio del proceso resoluciones: 
+2026-01-15 14:08:59 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-15 14:08:59 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-15 14:09:01 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-15 14:09:22 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-15 14:09:24 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-15 14:09:26 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260115_1409.xlsx
+2026-01-16 07:42:57 | INFO | Inicio del proceso resoluciones: 
+2026-01-16 07:42:58 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-16 07:42:58 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-16 07:43:00 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-16 07:43:21 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-16 07:43:24 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-16 07:43:26 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260116_0743.xlsx
+2026-01-16 07:44:57 | INFO | Inicio del proceso resoluciones: 
+2026-01-16 07:44:57 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-16 07:44:57 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-16 07:44:59 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-16 07:45:21 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-16 07:45:24 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-16 07:45:26 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260116_0745.xlsx
+2026-01-16 07:45:27 | ERROR | Proceso fallido: error en envío de correo
+Traceback (most recent call last):
+  File "C:\Users\emonsalve\Downloads\ReporteResoluciones 14012025\app\main.py", line 177, in main
+    enviar_reporte_email(destinatarios=destinatarios, asunto=asunto, cuerpo=cuerpo, archivo_adjunto=output_path)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\emonsalve\Downloads\ReporteResoluciones 14012025\app\emailUtils.py", line 38, in enviar_reporte_email
+    sg.send(mensaje)
+    ~~~~~~~^^^^^^^^^
+  File "C:\Users\emonsalve\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sendgrid\base_interface.py", line 63, in send
+    return self.client.mail.send.post(request_body=message)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\emonsalve\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\python_http_client\client.py", line 277, in http_request
+    self._make_request(opener, request, timeout=timeout)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\emonsalve\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\python_http_client\client.py", line 184, in _make_request
+    raise exc
+python_http_client.exceptions.UnauthorizedError: HTTP Error 401: Unauthorized
+2026-01-19 08:36:38 | INFO | Inicio del proceso resoluciones: 
+2026-01-19 08:36:38 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-19 08:36:38 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-19 08:36:40 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-19 08:37:02 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-19 08:37:05 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-19 08:37:07 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260119_0837.xlsx
+2026-01-21 15:45:38 | INFO | Inicio del proceso resoluciones: 
+2026-01-21 15:45:39 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-21 15:45:39 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-21 15:45:41 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-21 15:46:06 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-21 15:46:08 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-21 15:46:10 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260121_1546.xlsx
+2026-01-21 15:51:56 | INFO | Inicio del proceso resoluciones: 
+2026-01-21 15:51:56 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-21 15:51:56 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-21 15:51:57 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-21 15:52:20 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-21 15:52:23 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-21 15:52:24 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260121_1552.xlsx
+2026-01-21 16:51:59 | INFO | Inicio del proceso resoluciones: 
+2026-01-21 16:51:59 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-21 16:51:59 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-21 16:52:01 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-21 16:52:23 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-21 16:52:26 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-21 16:52:28 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260121_1652.xlsx
+2026-01-22 08:32:45 | INFO | Inicio del proceso resoluciones: 
+2026-01-22 08:32:46 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-22 08:32:46 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-22 08:32:49 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-22 08:33:11 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-22 08:33:15 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-22 08:33:17 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260122_0833.xlsx
+2026-01-23 08:33:20 | INFO | Inicio del proceso resoluciones: 
+2026-01-23 08:33:20 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-23 08:33:20 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-23 08:33:23 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-23 08:33:46 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-23 08:33:49 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-23 08:33:51 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260123_0833.xlsx
+2026-01-27 08:40:01 | INFO | Inicio del proceso resoluciones: 
+2026-01-27 08:40:02 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-01-27 08:40:02 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-01-27 08:40:04 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-01-27 08:40:29 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-01-27 08:40:32 | INFO | 
+🔌 Procesando base: WINPOS
+2026-01-27 08:40:33 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260127_0840.xlsx
+2026-02-03 15:42:07 | INFO | Inicio del proceso resoluciones: 
+2026-02-03 15:42:07 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-02-03 15:42:07 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-02-03 15:42:09 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-02-03 15:42:33 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-02-03 15:42:36 | INFO | 
+🔌 Procesando base: WINPOS
+2026-02-03 15:42:38 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260203_1542.xlsx
+2026-02-03 15:42:39 | ERROR | Proceso fallido: error en envío de correo
+Traceback (most recent call last):
+  File "C:\Users\emonsalve\Downloads\ReporteResoluciones 23012025\app\main.py", line 180, in main
+    enviar_reporte_email(destinatarios=destinatarios, cc=cc, asunto=asunto, cuerpo=cuerpo, archivo_adjunto=output_path)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\emonsalve\Downloads\ReporteResoluciones 23012025\app\emailUtils.py", line 42, in enviar_reporte_email
+    sg.send(mensaje)
+    ~~~~~~~^^^^^^^^^
+  File "C:\Users\emonsalve\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sendgrid\base_interface.py", line 63, in send
+    return self.client.mail.send.post(request_body=message)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\emonsalve\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\python_http_client\client.py", line 277, in http_request
+    self._make_request(opener, request, timeout=timeout)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\emonsalve\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\python_http_client\client.py", line 184, in _make_request
+    raise exc
+python_http_client.exceptions.BadRequestsError: HTTP Error 400: Bad Request
+2026-02-04 09:21:48 | INFO | Inicio del proceso resoluciones: 
+2026-02-04 09:21:48 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-02-04 09:21:48 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-02-04 09:21:50 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-02-04 09:22:16 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-02-04 09:22:19 | INFO | 
+🔌 Procesando base: WINPOS
+2026-02-04 09:22:21 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260204_0922.xlsx
+2026-02-05 08:44:46 | INFO | Inicio del proceso resoluciones: 
+2026-02-05 08:44:47 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-02-05 08:44:47 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-02-05 08:44:49 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-02-05 08:45:15 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-02-05 08:45:18 | INFO | 
+🔌 Procesando base: WINPOS
+2026-02-05 08:45:19 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260205_0845.xlsx
+2026-02-06 10:13:08 | INFO | Inicio del proceso resoluciones: 
+2026-02-06 10:13:08 | INFO | 
+ Inicio del proceso resoluciones: 
+2026-02-06 10:13:08 | INFO | 
+ Ejecutando consulta principal...
+NoneType: None
+2026-02-06 10:13:11 | INFO | 
+🔌 Procesando base: CEGID_PROD
+2026-02-06 10:13:33 | INFO | 
+🔌 Procesando base: JDE_PRODUCTION
+2026-02-06 10:13:37 | INFO | 
+🔌 Procesando base: WINPOS
+2026-02-06 10:13:38 | INFO | 
+ Proceso finalizado. Archivo generado: output/ControlResolucionesFacturacion_20260206_1013.xlsx
