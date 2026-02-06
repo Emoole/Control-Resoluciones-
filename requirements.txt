@@ -1,0 +1,7 @@
+pandas
+numpy
+sqlalchemy
+pyodbc
+sendgrid
+python-dotenv
+openpyxl
